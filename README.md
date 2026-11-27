@@ -1,20 +1,18 @@
 # Pooria Moozarm Nia
 
-I work in research and technology development, mainly in energy and materials science. My background is in electrochemistry, and my work has taken me through both academia and industry.
+Much of my work has been in energy and materials research, in both academia and industry. I'm interested in technology development and the practical challenges of taking research from the laboratory to a larger scale.
 
-I have a particular interest in scientific computing and how software, data and automation can improve experimental research. I use GitHub to share some of the tools and methods that have come out of my work.
+I also work with scientific software and have a particular interest in modelling, data analysis and the automation of research. This is where I share my public code.
 
-## Open-source projects
+## Projects
 
-**[Electrochemical Engineering Toolkit](https://github.com/pooriamn/electrochem-toolkit)**
+[**Electrochemical Engineering Toolkit**](https://github.com/pooriamn/electrochem-toolkit)
 
-A collection of Python tools for electrochemical modelling, data analysis and engineering calculations, with documented methods and reproducible examples.
+A Python library for electrochemical modelling and engineering calculations, with documented methods, numerical tests and examples using synthetic data.
 
-[Source code](https://github.com/pooriamn/electrochem-toolkit) · [Interactive examples](https://pooriamn.github.io/electrochem-toolkit/) · [Zenodo](https://doi.org/10.5281/zenodo.24407002)
+[Interactive examples](https://pooriamn.github.io/electrochem-toolkit/) · [Archived releases (Zenodo)](https://doi.org/10.5281/zenodo.24407002)
 
-## Research and publications
-
-My research has covered energy conversion and storage, functional materials and electrochemical systems.
+## Publications
 
 [Google Scholar](https://scholar.google.com/citations?user=SaiB5-8AAAAJ) · [ORCID](https://orcid.org/0000-0002-3049-3120)
 
@@ -32,6 +30,6 @@ My research has covered energy conversion and storage, functional materials and 
 
 ## Elsewhere
 
-Away from research, I enjoy photography, especially architecture and the way light changes our perception of space.
+I also enjoy photography, particularly architecture.
 
-[Website](https://pooriamn.github.io/) · [LinkedIn](https://uk.linkedin.com/in/pooriamn) · [Instagram](https://www.instagram.com/pooriamn/)
+[Personal website](https://pooriamn.github.io/) · [LinkedIn](https://uk.linkedin.com/in/pooriamn) · [Photography](https://www.instagram.com/pooriamn/)
