@@ -22,7 +22,7 @@ The computational studies use synthetic data with known reference values to inve
 - [Coupled electrochemical and thermal modelling](https://github.com/pooriamn/electrochem-toolkit/tree/main/studies/electrothermal-stack)
 - [Energy storage systems](https://github.com/pooriamn/electrochem-toolkit/tree/main/studies/flow-battery)
 
-[All computational studies](https://github.com/pooriamn/electrochem-toolkit/tree/main/studies) · [Interactive examples](https://pooriamn.github.io/electrochem-toolkit/) · [Citable release (Zenodo)](https://doi.org/10.5281/zenodo.24407002)
+[Some computational studies](https://github.com/pooriamn/electrochem-toolkit/tree/main/studies) · [Interactive examples](https://pooriamn.github.io/electrochem-toolkit/) · [Citable release (Zenodo)](https://doi.org/10.5281/zenodo.24407002)
 
 ### [Personal website](https://pooriamn.github.io/)
 
