@@ -1,24 +1,20 @@
 # Pooria Moozarm Nia
 
-I'm an electrochemist and Principal Scientist based in London, with a PhD in analytical chemistry and over a decade of experience in academic and industrial research.
+I work in research and technology development, mainly in energy and materials science. My background is in electrochemistry, and my work has taken me through both academia and industry.
 
-My background is in electrochemistry, materials science and energy technologies. Much of my work has involved taking ideas from the laboratory into practical engineering systems, with hydrogen production and energy storage as recurring themes.
+I have a particular interest in scientific computing and how software, data and automation can improve experimental research. I use GitHub to share some of the tools and methods that have come out of my work.
 
-Alongside experimental research, I develop software for scientific computing, data analysis and laboratory automation. I'm particularly interested in how these tools can improve the way research is carried out, from experimental design and instrumentation to analysis and decision-making.
-
-## Open-source work
+## Open-source projects
 
 **[Electrochemical Engineering Toolkit](https://github.com/pooriamn/electrochem-toolkit)**
 
-A Python toolkit for electrochemical modelling and engineering calculations. I started it to bring together methods I regularly use in research, with documented equations, tests and reproducible examples.
+A collection of Python tools for electrochemical modelling, data analysis and engineering calculations, with documented methods and reproducible examples.
 
-The repository includes case studies on impedance analysis, electrolyser heat balances, flow batteries, corrosion and reaction kinetics. The studies use synthetic data with known reference values.
+[Source code](https://github.com/pooriamn/electrochem-toolkit) · [Interactive examples](https://pooriamn.github.io/electrochem-toolkit/) · [Zenodo](https://doi.org/10.5281/zenodo.24407002)
 
-[Repository](https://github.com/pooriamn/electrochem-toolkit) · [Interactive examples](https://pooriamn.github.io/electrochem-toolkit/) · [Zenodo](https://doi.org/10.5281/zenodo.24407002)
+## Research and publications
 
-## Research
-
-My published research covers electrochemical energy conversion and storage, functional materials, membranes, surface engineering and corrosion.
+My research has covered energy conversion and storage, functional materials and electrochemical systems.
 
 [Google Scholar](https://scholar.google.com/citations?user=SaiB5-8AAAAJ) · [ORCID](https://orcid.org/0000-0002-3049-3120)
 
@@ -36,8 +32,6 @@ My published research covers electrochemical energy conversion and storage, func
 
 ## Elsewhere
 
-Outside work, I enjoy photography, particularly architecture, light and perspective.
+Away from research, I enjoy photography, especially architecture and the way light changes our perception of space.
 
-I'm always interested in exchanging ideas with people working in science, engineering and technology development, especially where research and industry meet.
-
-[Personal website](https://pooriamn.github.io/) · [LinkedIn](https://uk.linkedin.com/in/pooriamn) · [Instagram](https://www.instagram.com/pooriamn/)
+[Website](https://pooriamn.github.io/) · [LinkedIn](https://uk.linkedin.com/in/pooriamn) · [Instagram](https://www.instagram.com/pooriamn/)
